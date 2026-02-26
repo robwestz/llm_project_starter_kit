@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/contracts/drift_report.schema.json",
+  "title": "Drift Report",
+  "type": "object",
+  "required": ["version", "stage", "checks", "timestamp"],
+  "properties": {
+    "version": {"type": "string", "minLength": 1},
+    "stage": {"type": "string", "enum": ["plan_ready", "build_in_progress", "qa_ready", "handoff_ready"]},
+    "checks": {
+      "type": "object",
+      "required": ["scope_drift_checked", "goal_drift_checked", "context_drift_checked", "verification_drift_checked"],
+      "properties": {
+        "scope_drift_checked": {"type": "boolean"},
+        "goal_drift_checked": {"type": "boolean"},
+        "context_drift_checked": {"type": "boolean"},
+        "verification_drift_checked": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+    "timestamp": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "owner": {"type": "string"},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}

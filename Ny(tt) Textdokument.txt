@@ -1,0 +1,37 @@
+  Nuläge i ditt kit
+  Det är semiautomatiskt nu (inte full “form -> auto-generate” ännu).
+  Du kopierar in kitet och fyller de projektspecifika filerna enligt START_HERE.md (C:\Users\robin\OneDrive\agent\llm_project_starter_kit_generic\START_HERE.md), sedan kör du preflight.
+
+  Så gör du i nytt workspace idag
+
+  1. Kopiera in C:\Users\robin\OneDrive\agent\llm_project_starter_kit_generic till nya workspace-roten.
+  2. Fyll projektspecifika filer i ordningen i START_HERE.md (C:\Users\robin\OneDrive\agent\llm_project_starter_kit_generic\START_HERE.md).
+  3. Kör plan-gate: py -3 checks/validate_contracts.py --stage plan.
+  4. Bygg enligt WORKFLOW.md (C:\Users\robin\OneDrive\agent\llm_project_starter_kit_generic\execution\WORKFLOW.md).
+  5. Kör handoff-gate: py -3 checks/validate_contracts.py --stage handoff.
+
+  Vilka filer blir normalt projektspecifika
+  En bra baseline är 10–15 filer:
+
+  1. project_bootstrap/01..07 (7 filer)
+  2. context/CONTEXT_MANIFEST.md
+  3. planner/ROADMAP.md
+  4. traceability/GOAL_COVERAGE_MATRIX.md
+  5. contracts/instances/goals.contract.json
+  6. contracts/instances/plan.contract.json
+  7. contracts/instances/coverage.contract.json
+  8. contracts/instances/handoff.contract.json
+  9. evals/planner_regression_cases.md
+  10. innovation/ASYMMETRIC_EDGE_REGISTRY.md
+
+  Din formuläridé (5 fält -> unik agent/projektsetup)
+  Den är stark och robust om du gör så här:
+
+  1. Ha 5 obligatoriska inputs: mål, användare/problem, scope in/out, constraints, succémått.
+  2. Mappa dessa till template-variabler.
+  3. Rendera de 10–15 projektspecifika filerna automatiskt.
+  4. Låt allt statiskt ligga kvar oförändrat.
+  5. Kör preflight direkt efter generation.
+
+  Detta ger exakt det du vill åt: snabb skapandehastighet, hög stringens och låg drift.
+  Om du vill bygger jag nästa steg nu: en faktisk onboarding_generator som tar 5 fält och skriver ut alla projektspecifika filer automatiskt.

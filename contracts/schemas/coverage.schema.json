@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/contracts/coverage.schema.json",
+  "title": "Coverage Contract",
+  "type": "object",
+  "required": [
+    "version",
+    "threshold_percent",
+    "goal_statuses",
+    "tradeoff_approved",
+    "tradeoff_decision_ref"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "threshold_percent": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "goal_statuses": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "goal_id",
+          "status"
+        ],
+        "properties": {
+          "goal_id": {
+            "type": "string",
+            "pattern": "^G\\d+$"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "covered",
+              "partial",
+              "missing"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "tradeoff_approved": {
+      "type": "boolean"
+    },
+    "tradeoff_decision_ref": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,9 @@
+{
+  "profile": "standard",
+  "project_name": "test-onboarding",
+  "project_type": "api_service",
+  "primary_user": "developer",
+  "deadline": "3_months",
+  "compliance": "basic",
+  "num_goals": "2"
+}

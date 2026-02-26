@@ -1,0 +1,34 @@
+{
+  "handoff_id": "H-001",
+  "version": "0.1.0",
+  "goals_covered": [
+    {
+      "goal_id": "G1",
+      "status": "covered",
+      "evidence": [
+        "Initial setup for Leverera fungerande API"
+      ]
+    },
+    {
+      "goal_id": "G2",
+      "status": "partial",
+      "evidence": [
+        "Initial setup for Säker autentisering"
+      ]
+    }
+  ],
+  "verification": {
+    "commands": [
+      {
+        "command": "py -3 checks/validate_contracts.py --stage plan",
+        "result": "pass"
+      }
+    ]
+  },
+  "confidence": {
+    "score": 75,
+    "known_unknowns": [
+      "Project-specific details to be refined in first sprint"
+    ]
+  }
+}

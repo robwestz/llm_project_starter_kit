@@ -1,0 +1,14 @@
+{
+  "stage": "plan",
+  "files": [
+    "project_bootstrap/01_goals.md",
+    "project_bootstrap/03_scope_and_non_goals.md",
+    "project_bootstrap/04_constraints.md",
+    "context/CONTEXT_MANIFEST.md",
+    "execution/STATE_MACHINE.md",
+    "knowledge_base/00_project_overview.md",
+    "knowledge_base/02_domain_rules.md",
+    "planner/ROADMAP.md",
+    "traceability/GOAL_COVERAGE_MATRIX.md"
+  ]
+}

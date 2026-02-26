@@ -1,0 +1,32 @@
+{
+  "plan_id": "P-001",
+  "version": "0.1.0",
+  "goal_links": [
+    "G1",
+    "G2"
+  ],
+  "work_packages": [
+    {
+      "id": "WP-001",
+      "title": "Deliver Leverera fungerande API",
+      "goal_links": [
+        "G1"
+      ],
+      "verification": [
+        "Evidence for API svarar korrekt",
+        "Preflight contract checks pass"
+      ]
+    },
+    {
+      "id": "WP-002",
+      "title": "Deliver Säker autentisering",
+      "goal_links": [
+        "G2"
+      ],
+      "verification": [
+        "Evidence for Auth validerad",
+        "Preflight contract checks pass"
+      ]
+    }
+  ]
+}

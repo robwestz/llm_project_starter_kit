@@ -1,0 +1,25 @@
+{
+  "project_id": "test-onboarding",
+  "version": "0.1.0",
+  "updated_at": "2026-02-26",
+  "goals": [
+    {
+      "id": "G1",
+      "summary": "Leverera fungerande API",
+      "metric": "API svarar korrekt",
+      "target": "100% happy-path tester",
+      "priority": "critical"
+    },
+    {
+      "id": "G2",
+      "summary": "Säker autentisering",
+      "metric": "Auth validerad",
+      "target": "Security checklist pass",
+      "priority": "high"
+    }
+  ],
+  "non_goals": [
+    "Adding features outside approved scope",
+    "Marking work as complete without evidence"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "threshold_percent": 70,
+  "goal_statuses": [
+    {
+      "goal_id": "G1",
+      "status": "covered"
+    },
+    {
+      "goal_id": "G2",
+      "status": "partial"
+    }
+  ],
+  "tradeoff_approved": true,
+  "tradeoff_decision_ref": "D-20260226-001"
+}
